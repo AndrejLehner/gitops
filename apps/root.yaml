@@ -6,7 +6,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/finovra-app/gitops.git
+    repoURL: https://github.com/AndrejLehner/gitops.git
     targetRevision: main
     path: apps
   destination:
